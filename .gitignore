@@ -1,0 +1,28 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Secrets — never commit
+.env
+*.keystore
+keystore.properties
+
+
+
+
+
+
+
+
+
+
+
+
+
